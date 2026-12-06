@@ -1,0 +1,34 @@
+{
+    "/cars": {
+        "get": {
+            "data": [
+                {
+                    "type": "Спортивное купе",
+                    "category": "SPORT",
+                    "priority": "Управляемость и динамика",
+                    "practicality": "Средняя",
+                    "character": "Эмоциональный"
+                },
+                {
+                    "type": "Городской седан",
+                    "category": "CITY",
+                    "priority": "Комфорт на каждый день",
+                    "practicality": "Высокая",
+                    "character": "Сдержанный"
+                },
+                {
+                    "type": "Универсал",
+                    "category": "TOURING",
+                    "priority": "Дальние и городские поездки",
+                    "practicality": "Очень высокая",
+                    "character": "Практичный"
+                }
+            ]
+        }
+    },
+    "/requests": {
+        "post": {
+            "message": "Заявка получена"
+        }
+    }
+}
